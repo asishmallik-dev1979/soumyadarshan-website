@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Dr. Soumyadarshan Nayak | Neurologist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header / Hero -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto px-6 py-8 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2">
+        <h1 class="text-3xl font-bold">Dr. Soumyadarshan Nayak</h1>
+        <p class="mt-2 text-lg text-gray-600">Consultant Neurologist • Epilepsy • Headache • Stroke • Movement Disorders</p>
+        <p class="mt-4 text-sm text-gray-500">Practising Since 2009</p>
+      </div>
+      <div class="md:w-1/2 mt-6 md:mt-0 text-center">
+        <img src="profile.jpg" alt="Dr. Soumyadarshan Nayak" class="w-48 h-48 rounded-full mx-auto shadow-lg">
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="container mx-auto px-6 py-10 bg-white mt-6 rounded-lg shadow">
+    <h2 class="text-2xl font-semibold mb-4">About Me</h2>
+    <p class="text-gray-700">
+      Dr. Soumyadarshan Nayak is Associate Professor & Head of the Department of Neurology at MKCG Medical College and Hospital, Berhampur, Odisha, and attached with Aahan Neuro Care in Cuttack. He has extensive experience in all areas of neurology, particularly Movement Disorders (Dystonia, Parkinsonism), Epilepsy, Headache and Stroke. :contentReference[oaicite:0]{index=0}
+    </p>
+    <p class="mt-2 text-gray-700">
+      He completed his MBBS and MD (General Medicine) from SCB Medical College, Cuttack, and his DM in Neurology from SMS Medical College, Jaipur. Dr. Nayak has attended numerous professional courses and workshops and is actively involved in teaching, research and clinical care. :contentReference[oaicite:1]{index=1}
+    </p>
+  </section>
+
+  <!-- Expertise Section -->
+  <section id="expertise" class="container mx-auto px-6 py-10">
+    <h2 class="text-2xl font-semibold mb-4">Expertise & Specialisation</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-bold text-lg mb-2">Key Areas of Practice</h3>
+        <ul class="list-disc list-inside text-gray-700">
+          <li>Epilepsy</li>
+          <li>Headache Disorders</li>
+          <li>Stroke & Neurocritical Care</li>
+          <li>Movement Disorders (Dystonia, Parkinsonism)</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h3 class="font-bold text-lg mb-2">Clinical Skills</h3>
+        <ul class="list-disc list-inside text-gray-700">
+          <li>Botulinum Toxin Therapy for Spasticity</li>
+          <li>Emergent Stroke Care & Thrombolysis</li>
+          <li>Neurological Assessment & Diagnostics</li>
+          <li>Headache Clinic Patient Management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Publications -->
+  <section id="research" class="container mx-auto px-6 py-10 bg-white rounded-lg shadow">
+    <h2 class="text-2xl font-semibold mb-4">Research & Publications</h2>
+    <p class="text-gray-700">
+      Dr. Nayak has contributed to numerous research studies and papers in neurology, including topics such as headache disorders, demyelinating diseases, and neurodegenerative disorders. :contentReference[oaicite:2]{index=2}
+    </p>
+    <ul class="list-disc list-inside text-gray-700 mt-3">
+      <li>Clinical spectrum of idiopathic inflammatory demyelinating disorders</li>
+      <li>Tinnitus and its current treatment — Journal of the Formosan Medical Association</li>
+      <li>Cerebral venous sinus thrombosis — Neurology India</li>
+      <!-- Add more from original content -->
+    </ul>
+  </section>
+
+  <!-- Contact / Appointment Section -->
+  <section id="contact" class="container mx-auto px-6 py-10">
+    <h2 class="text-2xl font-semibold mb-4">Contact & Appointments</h2>
+    <div class="bg-white p-6 rounded-lg shadow md:flex md:items-center">
+      <div class="md:w-1/2">
+        <p class="text-gray-700"><strong>Clinic:</strong> Aahan NeuroCare, Cuttack, Odisha</p>
+        <p class="text-gray-700"><strong>Booking Time:</strong> 08:00 AM – 07:00 PM (By Appointment Only)</p>
+        <p class="text-gray-700"><strong>Phone:</strong> +91 9777553777</p>
+        <p class="text-gray-700"><strong>Email:</strong> info@aahanneurocare.com</p>
+      </div>
+      <div class="md:w-1/2 mt-4 md:mt-0">
+        <form class="space-y-4">
+          <input type="text" placeholder="Your Name" class="w-full border p-2 rounded">
+          <input type="email" placeholder="Your Email" class="w-full border p-2 rounded">
+          <textarea placeholder="Your Message" class="w-full border p-2 rounded"></textarea>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6 mt-10">
+    <p class="text-sm">&copy; 2026 Dr. Soumyadarshan Nayak | All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
